@@ -1,0 +1,4 @@
+Total_IT_MWh,Total_Facility_MWh,Avg_Fleet_PUE,Carbon_Tonnes,Water_ML,Weighted_Water_ML,Evening_Peak_MW,Total_Cost_Cr_INR,Migration_MWh,Jobs_Migrated,Total_Batch_Jobs,Strategy
+26115.4,34577.7,1.324,21574.84,54.82,205.52,204.89,24.898,0.0,0,60,Status_Quo
+26115.4,34441.1,1.319,19759.73,53.93,199.5,181.58,23.588,69.06,47,60,Carbon_Only
+26115.4,34552.8,1.323,19957.15,54.53,191.2,145.52,23.506,83.76,55,60,JalaUrja_Joint

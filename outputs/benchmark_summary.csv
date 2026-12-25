@@ -1,0 +1,5 @@
+Total_IT_MWh,Total_Facility_MWh,Avg_Fleet_PUE,Carbon_Tonnes,Water_ML,Potable_Water_ML,Weighted_Water_ML,Evening_Peak_MW,Total_Cost_Cr_INR,Migration_MWh,Jobs_Migrated,Total_Batch_Jobs,Checkpoint_Overhead_MWh,Strategy,Oracle_Optimality_Pct,Max_Hub_Job_Share_Pct
+31096.3,38898.0,1.251,24456.47,60.17,48.26,191.25,238.45,28.171,0.0,0,90,0.0,Status_Quo,0.0,
+31096.3,39019.7,1.255,21375.97,60.85,46.31,174.94,177.8,25.642,82.32,64,90,0.0,Carbon_Only,0.0,
+31191.9,39257.5,1.259,22964.42,61.71,45.14,166.18,151.89,26.926,92.34,72,90,95.61,JalaUrja_ZeroOracle,71.6,28.9
+31096.3,39158.0,1.259,21877.24,61.75,44.99,164.49,110.58,25.787,73.98,62,90,0.0,JalaUrja_OracleBound,100.0,

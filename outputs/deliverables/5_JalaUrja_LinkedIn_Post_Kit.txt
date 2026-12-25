@@ -1,0 +1,32 @@
+=====================================================================
+LINKEDIN POST (COPY-PASTE READY)
+=====================================================================
+
+India's AI boom is racing toward 8+ GW by 2030 — but nobody is talking about the hidden collision: WATER & THE EVENING POWER GRID. 💧⚡
+
+Over 50% of India's data centres sit in high or extremely high water-stressed basins (like Delhi-NCR & Hyderabad), competing with citizens for groundwater while straining evening coal grids.
+
+Even worse? Standard "carbon-only" AI schedulers often dump compute into dry solar hubs or overload a single coastal city!
+
+So I built **JalaUrja** — a Zero-Oracle, Water- and Grid-Aware AI Workload Router powered by live NASA satellite telemetry and thermodynamic liquid-cooling physics.
+
+What JalaUrja achieves WITHOUT knowing future jobs (100% causal real-time):
+✅ 13.1% Freshwater Scarcity Risk Cut (±0.9% across 5-seed Monte Carlo)
+✅ 36.3% Evening Grid Peak Shaved (shifting flexible AI training to 10:30–15:30 IST Solar Surplus)
+✅ 6.1% CO2 Emissions Avoided across Summer, Monsoon & Winter NASA data
+✅ INR 124.5 Lakh/week saved in electricity costs (proving sustainability is profitable!)
+✅ Aquifer-Proportional Guardrails — keeping ALL 6 Indian hubs safely below groundwater limits
+
+Scaled to India's 8 GW 2030 AI horizon, this single software layer can protect drinking water for ~0.75 Lakh citizens/year and avoid ~1.98 GW of coal peaker plants!
+
+Full reproducible Python + MILP + Interactive Command Center built from scratch.
+Would love feedback from Cloud Architects, CleanTech founders, and Energy Policy leaders! 👇
+
+#SustainableAI #GreenCloud #IndiaAI #CleanTech #WaterSecurity #SmartGrid #MachineLearning #EnergyTransition #DigitalTwin #ClimateTech
+
+=====================================================================
+KAUNSI IMAGES UPLOAD KARNI HAIN? (Upload these 3 images as a Carousel!)
+=====================================================================
+1. Image 1 (Hook): Screenshot of Tab 1 (Your glowing India Migration Map + Aquifer Guard Bar Chart)
+2. Image 2 (Proof): outputs/executive_publication_figures.png (4-panel scientific benchmark)
+3. Image 3 (Product/Impact): Screenshot of Tab 4 (Live Job Router + JSON API) OR Tab 5 (2030 Policy War-Room)

@@ -1,0 +1,10 @@
+﻿venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+polish_pro.py
+patch_bug.py
+final_fix.py
+build_project.py
+personalize_paper.py
+generate_deliverables.py
